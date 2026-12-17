@@ -222,3 +222,14 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+
+# Link checker cache
+.lycheecache
+
+# BMAD: everything is committed except personal overrides.
+# .worktreeinclude copies them into new worktrees.
+_bmad/custom/*.user.toml
+
+# Claude Code: personal settings and its own worktrees
+.claude/settings.local.json
+.claude/worktrees/

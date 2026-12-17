@@ -1,0 +1,18 @@
+{
+  "config": {
+    "default": true,
+    // Prose is written one paragraph per line; no hard wrap.
+    "MD013": false,
+    // Inline HTML is fine for diagrams and tables with merged cells.
+    "MD033": false,
+    // Several sections may share a sub-heading such as "Example".
+    "MD024": { "siblings_only": true }
+  },
+  "globs": ["**/*.md"],
+  "ignores": [
+    "_bmad/**",
+    ".claude/**",
+    ".worktrees/**",
+    "node_modules/**"
+  ]
+}

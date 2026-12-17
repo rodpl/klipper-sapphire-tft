@@ -1,0 +1,8 @@
+#!/bin/sh
+# A previous HEAD of all zeros means a fresh checkout: git worktree add or clone.
+case "$1" in
+  0000000000000000000000000000000000000000)
+    python3 -I "$(git rev-parse --show-toplevel)/scripts/worktree_include.py" || true
+    ;;
+esac
+exit 0

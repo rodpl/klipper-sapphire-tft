@@ -46,6 +46,27 @@ A wrong address can disturb heaters, steppers or the MCU itself. When the code i
 
 There is no warranty: see the license.
 
+## Development
+
+After cloning, turn on the repository's git hooks once:
+
+```sh
+git config core.hooksPath .githooks
+```
+
+- `pre-commit` runs `scripts/check_privacy.py` on staged files. It looks for home paths, e-mail
+  addresses, private IP addresses, `*.local` host names, MAC addresses and JPEG EXIF data. It also reads
+  an optional private denylist kept outside the repository, at `~/.config/klipper-sapphire-tft/denylist.txt`.
+- `post-checkout` copies the gitignored files listed in `.worktreeinclude` into a new worktree. Claude Code
+  reads the same file for the worktrees it creates.
+
+CI (GitHub Actions) runs markdownlint, an offline check of internal links, ruff and the privacy check with
+gitleaks on every push and pull request. External links are checked weekly.
+
+Planning follows the [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD). Its files under `_bmad/`
+and `.claude/skills/bmad-*` are third-party, MIT-licensed, and are committed so that every clone and worktree
+has them.
+
 ## License
 
 [GPL-3.0](LICENSE), the same as Klipper, because the module runs inside Klipper.

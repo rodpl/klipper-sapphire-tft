@@ -1,0 +1,10 @@
+# Klipper's host runs on Python 3; 3.9 is the oldest still common on printer SBCs.
+target-version = "py39"
+line-length = 100
+extend-exclude = ["_bmad", ".claude"]
+
+[lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+
+[format]
+quote-style = "double"
