@@ -66,8 +66,8 @@ CI (GitHub Actions) runs markdownlint, an offline check of internal links, ruff 
 gitleaks on every push and pull request. External links are checked weekly.
 
 Planning follows the [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD). Its files under `_bmad/`
-and `.claude/skills/bmad-*` are third-party, MIT-licensed, and are committed so that every clone and worktree
-has them.
+and `.agents/skills/` (linked from `.claude/skills/`) are third-party, MIT-licensed, and are committed so that
+every clone and worktree has them. `skills-lock.json` pins their source commits.
 
 ## License
 

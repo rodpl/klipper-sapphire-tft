@@ -1,0 +1,8 @@
+# Default gitleaks rules, minus third-party skill files whose docs contain
+# made-up example tokens. _bmad/ stays scanned: our overrides live there.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Vendored BMAD skills"
+paths = ['''^\.agents/skills/''', '''^\.claude/skills/''']

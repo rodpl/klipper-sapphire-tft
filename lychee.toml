@@ -1,5 +1,5 @@
 # Link check: internal links on every push and PR (--offline), all links weekly.
-exclude_path = ["_bmad", ".claude", ".worktrees"]
+exclude_path = ["_bmad", ".agents", ".claude", ".worktrees"]
 exclude = [
   "^https?://localhost",
   "^https?://127\\.0\\.0\\.1",

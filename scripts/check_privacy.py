@@ -27,7 +27,7 @@ from pathlib import Path
 ALLOW_MARKER = "privacy-allow"
 
 # Third-party content: only the private denylist applies there.
-VENDORED_PREFIXES = ("_bmad/", ".claude/skills/")
+VENDORED_PREFIXES = ("_bmad/", ".agents/", ".claude/skills/")
 
 # This file describes the patterns and would match itself.
 SELF = "scripts/check_privacy.py"
