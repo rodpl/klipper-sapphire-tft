@@ -230,6 +230,8 @@ __marimo__/
 # .worktreeinclude copies them into new worktrees.
 _bmad/custom/*.user.toml
 
-# Claude Code: personal settings and its own worktrees
+# Claude Code personal settings
 .claude/settings.local.json
-.claude/worktrees/
+
+# Worktrees, for every tool and harness: <repo>/.worktrees/<name>
+.worktrees/

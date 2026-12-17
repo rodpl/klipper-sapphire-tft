@@ -1,4 +1,4 @@
 # Gitignored files copied from the main checkout into every new worktree.
-# .gitignore syntax. Read by Claude Code (claude --worktree, subagent and
-# desktop worktrees) and by .githooks/post-checkout (plain git worktree add).
+# .gitignore syntax. Applied by .githooks/post-checkout on every new worktree:
+# plain git worktree add and Claude Code's WorktreeCreate hook alike.
 _bmad/custom/*.user.toml
