@@ -57,10 +57,13 @@ git config core.hooksPath .githooks
 - `pre-commit` runs `scripts/check_privacy.py` on staged files. It looks for home paths, e-mail
   addresses, private IP addresses, `*.local` host names, MAC addresses and JPEG EXIF data. It also reads
   an optional private denylist kept outside the repository, at `~/.config/klipper-sapphire-tft/denylist.txt`.
-- `post-checkout` copies the gitignored files listed in `.worktreeinclude` into a new worktree.
 
 Worktrees live in `.worktrees/<name>` at the repository root, whatever creates them. Claude Code is pointed
-there by the `WorktreeCreate` and `WorktreeRemove` hooks in `.claude/settings.json`.
+there by the `WorktreeCreate` and `WorktreeRemove` hooks in `.claude/settings.json`; a branch `feat/x` gets
+the folder `.worktrees/feat-x`.
+
+Personal BMAD settings (`_bmad/custom/*.user.toml`, gitignored) are changed only in the main checkout. BMAD
+reads them from there in every worktree that has none of its own, so there is nothing to copy.
 
 CI (GitHub Actions) runs markdownlint, an offline check of internal links, ruff and the privacy check with
 gitleaks on every push and pull request. External links are checked weekly.

@@ -226,8 +226,8 @@ __marimo__/
 # Link checker cache
 .lycheecache
 
-# BMAD: everything is committed except personal overrides.
-# .worktreeinclude copies them into new worktrees.
+# BMAD: everything is committed except personal overrides, kept in the main
+# checkout only; worktrees read them from there.
 _bmad/custom/*.user.toml
 
 # Claude Code personal settings
